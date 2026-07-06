@@ -82,6 +82,15 @@ dependencies {
     ksp libs.hilt.android.compiler
     ksp libs.androidx.hilt.compiler
 
+    // Location Services
+    implementation libs.playServicesLocation
+
+    // Retrofit
+    implementation libs.retrofit
+    implementation libs.converterMoshi
+    implementation libs.loggingInterceptor
+    implementation libs.moshi.kotlin
+
     // Room
     implementation libs.androidx.room.runtime
     ksp libs.androidx.room.compiler

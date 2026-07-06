@@ -85,6 +85,11 @@ fun NotesScreen(
                 )
             }
             Spacer(modifier = Modifier.height(16.dp))
+            Button( onClick = {navController.navigate(
+                com.plcoding.cleanarchitecturenoteapp.feature_weather.presentation.util.Screen.WeatherScreen.route
+            )}) {
+                Text("Click me")
+            }
             LazyColumn(modifier = Modifier.fillMaxSize()) {
                 items(state.notes) { note ->
                     NoteItem(
@@ -104,7 +109,7 @@ fun NotesScreen(
                                     message = "Note deleted",
                                     actionLabel = "Undo"
                                 )
-                                if(result == SnackbarResult.ActionPerformed) {
+                                if (result == SnackbarResult.ActionPerformed) {
                                     viewModel.onEvent(NotesEvent.RestoreNote)
                                 }
                             }
